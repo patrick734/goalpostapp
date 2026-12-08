@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    goalpost: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    goalpost: "0x7E5465055c1f76771fAb72612AF0981cB8D2A0BE" as `0x${string}` | "",
+    feeVault: "0x02E88f8f2197C922223eF3CDfA3b6eD8C0a60f91" as `0x${string}` | "",
     /** The $GOAL token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Goalpost was deployed at. */
-  deployBlock: 0,
+  deployBlock: 19866556,
 
   /** ElyNames on Elysium, for typing wallets as name.ely and showing names next to wallets. */
   elyNames: {

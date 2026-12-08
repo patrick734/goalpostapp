@@ -1,0 +1,10 @@
+{
+  "chainId": 99901,
+  "deployBlock": 19866556,
+  "owner": "0x0Dde820C93B5D38A249756348D928ceD3B8f401B",
+  "treasury": "0x0Dde820C93B5D38A249756348D928ceD3B8f401B",
+  "GoalpostFeeVault": "0x02E88f8f2197C922223eF3CDfA3b6eD8C0a60f91",
+  "Goalpost": "0x7E5465055c1f76771fAb72612AF0981cB8D2A0BE",
+  "feeBps": 100,
+  "token": ""
+}
