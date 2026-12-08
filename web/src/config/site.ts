@@ -14,7 +14,7 @@ export const SITE = {
     goalpost: "0x7E5465055c1f76771fAb72612AF0981cB8D2A0BE" as `0x${string}` | "",
     feeVault: "0x02E88f8f2197C922223eF3CDfA3b6eD8C0a60f91" as `0x${string}` | "",
     /** The $GOAL token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x88c22FeDF68DE8ECD4210f63F8b6eDDF97a06E90" as `0x${string}` | "",
   },
   /** Block Goalpost was deployed at. */
   deployBlock: 19866556,
